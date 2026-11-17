@@ -14,7 +14,7 @@ React · Git
 
 ### What I'm building
 
-**[SmartDesk — Employee Support Ticket System](https://github.com/ChinmayGupta-prog/studentbites-restaurant-order-management-system.git)**  
+**[SmartDesk — Employee Support Ticket System](https://github.com/ChinmayGupta-prog/smartdesk-employee-support-ticket-system)**  
 Role-based help desk for raising, assigning, and resolving support tickets.  
 JWT authentication with rotating refresh tokens, layered authorization across
 employee / agent / admin, controlled ticket status transitions with full audit
@@ -26,7 +26,7 @@ Full-stack vendor and contract management with search, filtering, expiry
 tracking, and a contract renewal workflow.  
 Java 21 · Spring Boot · Spring Data JPA · MySQL · React · Material UI
 
-**[StudentBites — Restaurant Ordering](https://github.com/ChinmayGupta-prog/studentbites-restaurant-order-management)**  
+**[StudentBites — Restaurant Ordering](https://github.com/ChinmayGupta-prog/studentbites-restaurant-order-management-system)**  
 Server-rendered campus ordering app — session-backed carts, authenticated
 checkout, persisted orders, and printable invoices.  
 Java 17 · Spring Boot · Spring MVC · Thymeleaf · JPA · MySQL
