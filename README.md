@@ -51,9 +51,7 @@ Server-rendered campus ordering app.
 ---
 
 ### DSA practice
-170+ LeetCode problems solved (60+ Medium) · [LeetCode profile]
-(https://leetcode.com/u/Chinmay_12a/) · [Java solutions by pattern] 
-(https://github.com/ChinmayGupta-prog/dsa-solutions)
+170+ LeetCode problems solved (60+ Medium) · [LeetCode profile](https://leetcode.com/u/Chinmay_12a/) · [Java solutions by pattern](https://github.com/ChinmayGupta-prog/dsa-solutions)
 
 ### Open to
 **Java Full Stack** and **Java Developer** roles · open to relocating
