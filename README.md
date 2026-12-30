@@ -27,7 +27,7 @@ Full-stack, role-based help desk for raising, assigning and resolving support ti
 - Layered authorization across employee / agent / admin roles
 - Controlled ticket status transitions with full audit history
 - 11-table PostgreSQL schema managed with Flyway; Docker Compose setup
-- React frontend; 24 automated tests (JUnit 5, Mockito, AssertJ, Vitest)
+- React frontend; 114 automated tests (JUnit 5, Mockito, AssertJ, Vitest)
 
 `Java 21` `Spring Boot 3` `Spring Security` `PostgreSQL` `Flyway` `Docker` `React`
 
